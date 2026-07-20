@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amber Bean — Crafted Slowly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="container">
+    <nav>
+      <a href="#home" class="logo">Coffee<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Overview</a></li>
+        <li><a href="#menu">Products</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#order">Contact</a></li>
+      </ul>
+      <div style="display:flex;align-items:center;gap:18px;">
+        <span style="opacity:0.7;font-size:1.05rem;cursor:pointer;">⚲</span>
+        <a href="#order" class="nav-cta">Order Now</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="glow" style="width:500px;height:500px;background:var(--gold);top:-100px;right:-150px;"></div>
+  <div class="container hero-grid">
+    <div>
+      <span class="hero-eyebrow">Premium · Since 2017</span>
+      <h1>Crafting your <em>perfect</em> coffee</h1>
+      <p>Single-origin beans, roasted in small batches every week, poured by people who genuinely care how your morning starts.</p>
+      <div class="btn-row">
+        <a href="#order" class="btn btn-primary">Order Online</a>
+        <a href="#menu" class="btn btn-outline">View Menu</a>
+      </div>
+      <div class="hero-dots" style="display:flex;gap:8px;margin-top:44px;">
+        <span style="width:22px;height:3px;background:var(--gold);display:block;border-radius:2px;"></span>
+        <span style="width:8px;height:3px;background:var(--line);display:block;border-radius:2px;"></span>
+        <span style="width:8px;height:3px;background:var(--line);display:block;border-radius:2px;"></span>
+        <span style="width:8px;height:3px;background:var(--line);display:block;border-radius:2px;"></span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orbit-ring" style="width:400px;height:400px;"></div>
+      <div class="cup-wrap">
+        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=700&auto=format&fit=crop" alt="Latte with milk splash">
+      </div>
+      <div class="bean-dot" style="width:14px;height:14px;top:20px;left:30px;animation-delay:0s;"></div>
+      <div class="bean-dot" style="width:10px;height:10px;bottom:40px;right:20px;animation-delay:1.2s;"></div>
+      <div class="bean-dot" style="width:12px;height:12px;bottom:100px;left:0;animation-delay:0.6s;"></div>
+      <div class="bean-dot" style="width:9px;height:9px;top:80px;right:-10px;animation-delay:1.8s;"></div>
+      <div class="ice-cube" style="width:26px;height:26px;top:50px;right:40px;animation-delay:0.3s;"></div>
+      <div class="ice-cube" style="width:20px;height:20px;bottom:70px;left:20px;animation-delay:1.4s;"></div>
+      <div class="ice-cube" style="width:16px;height:16px;top:140px;left:-15px;animation-delay:0.9s;"></div>
+      <div class="steam" style="height:40px;top:60px;left:170px;animation-delay:0s;"></div>
+      <div class="steam" style="height:34px;top:64px;left:185px;animation-delay:0.8s;"></div>
+      <div class="steam" style="height:38px;top:58px;left:155px;animation-delay:1.5s;"></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding:60px 0;">
+  <div class="container">
+    <div class="duo-grid" style="align-items:center;">
+      <div class="duo-imgs" style="height:360px;">
+        <img class="img-a" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=700&auto=format&fit=crop" alt="Coffee product shot" style="width:60%;height:75%;">
+        <img class="img-b" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=600&auto=format&fit=crop" alt="Latte art close up" style="width:48%;height:50%;">
+      </div>
+      <div class="duo-text">
+        <span class="eyebrow">Signature Blend</span>
+        <h2>Coffee, Coffee</h2>
+        <p>Our house blend brings together three origins — Ethiopian brightness, Colombian body, and a touch of Sumatra earthiness — roasted together for a cup that's balanced from first sip to last.</p>
+        <a href="#order" class="btn btn-primary" style="margin-top:10px;">Buy Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee">
+  <div class="marquee-track">
+    <span>SINGLE ORIGIN BEANS</span>
+    <span>ROASTED WEEKLY</span>
+    <span>FREE DELIVERY OVER $25</span>
+    <span>SUSTAINABLY SOURCED</span>
+    <span>SINGLE ORIGIN BEANS</span>
+    <span>ROASTED WEEKLY</span>
+    <span>FREE DELIVERY OVER $25</span>
+    <span>SUSTAINABLY SOURCED</span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="container duo-grid">
+    <div class="duo-imgs">
+      <img class="img-a" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=800&auto=format&fit=crop" alt="Coffee roasting process">
+      <img class="img-b" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=600&auto=format&fit=crop" alt="Pour over coffee">
+    </div>
+    <div class="duo-text">
+      <span class="eyebrow">Our Story</span>
+      <h2>Roasted with patience, since 2017</h2>
+      <p>Amber Bean started as a single roaster in a small garage, obsessed with getting one thing right: the roast. Nine years later, that obsession hasn't changed.</p>
+      <p>Every bag is roasted in small batches, cupped and tasted before it ever reaches a shelf — because a rushed roast is a wasted bean.</p>
+      <div class="duo-stats">
+        <div><span class="duo-stat-num">9</span><span class="duo-stat-label">Years Roasting</span></div>
+        <div><span class="duo-stat-num">12</span><span class="duo-stat-label">Origins Sourced</span></div>
+        <div><span class="duo-stat-num">4.9</span><span class="duo-stat-label">Avg. Rating</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">The Menu</span>
+      <h2>Brewed to order</h2>
+      <p>Every cup is brewed fresh, never batch-poured hours ahead.</p>
+    </div>
+    <div class="menu-tabs">
+      <div class="menu-tab active" data-tab="espresso">Espresso</div>
+      <div class="menu-tab" data-tab="filter">Filter</div>
+      <div class="menu-tab" data-tab="cold">Cold Brew</div>
+      <div class="menu-tab" data-tab="pastry">Pastries</div>
+    </div>
+    <div class="menu-grid active" id="espresso">
+      <div class="menu-item"><div><div class="menu-item-name">Espresso</div><div class="menu-item-desc">Double shot, our house blend</div></div><div class="menu-item-price">$3.5</div></div>
+      <div class="menu-item"><div><div class="menu-item-name">Flat White</div><div class="menu-item-desc">Silky micro-foam, ristretto shots</div></div><div class="menu-item-price">$4.5</div></div>
+      <div class="menu-item"><div><div class="menu-item-name">Cappuccino</div><div class="menu-item-desc">Equal parts espresso, milk, foam</div></div><div class="menu-item-price">$4.5</div></div>
+      <div class="menu-item"><div><div class="menu-item-name">Caramel Macchiato</div><div class="menu-item-desc">Vanilla, espresso, caramel drizzle</div></div><div class="menu-item-price">$5.2</div></div>
+    </div>
+    <div class="menu-grid" id="filter">
+      <div class="menu-item"><div><div class="menu-item-name">V60 Pour Over</div><div class="menu-item-desc">Single-origin, brewed to order</div></div><div class="menu-item-price">$5.5</div></div>
+      <div class="menu-item"><div><div class="menu-item-name">Batch Filter</div><div class="menu-item-desc">Daily rotating single origin</div></div><div class="menu-item-price">$3.8</div></div>
+    </div>
+    <div class="menu-grid" id="cold">
+      <div class="menu-item"><div><div class="menu-item-name">Classic Cold Brew</div><div class="menu-item-desc">Steeped 18 hours, smooth and bold</div></div><div class="menu-item-price">$4.8</div></div>
+      <div class="menu-item"><div><div class="menu-item-name">Iced Vanilla Latte</div><div class="menu-item-desc">House vanilla, espresso, cold milk</div></div><div class="menu-item-price">$5.0</div></div>
+    </div>
+    <div class="menu-grid" id="pastry">
+      <div class="menu-item"><div><div class="menu-item-name">Butter Croissant</div><div class="menu-item-desc">Baked fresh every morning</div></div><div class="menu-item-price">$3.2</div></div>
+      <div class="menu-item"><div><div class="menu-item-name">Almond Biscotti</div><div class="menu-item-desc">Twice-baked, perfect for dipping</div></div><div class="menu-item-price">$2.8</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Gallery</span>
+      <h2>Inside the roastery</h2>
+    </div>
+    <div class="gallery-grid">
+      <a href="#"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=800&auto=format&fit=crop" alt="Roasting coffee"></a>
+      <a href="#"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=600&auto=format&fit=crop" alt="Pour over"></a>
+      <a href="#"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=600&auto=format&fit=crop" alt="Coffee shop interior"></a>
+      <a href="#"><img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=800&auto=format&fit=crop" alt="Latte art"></a>
+      <a href="#"><img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=600&auto=format&fit=crop" alt="Coffee beans"></a>
+      <a href="#"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?q=80&w=600&auto=format&fit=crop" alt="Barista at work"></a>
+    </div>
+  </div>
+</section>
+
+<section class="testimonial">
+  <div class="container">
+    <blockquote>"The best flat white in the city, no contest. You can genuinely taste the difference in how carefully the beans are roasted."</blockquote>
+    <cite>— Weekend Brew Journal</cite>
+  </div>
+</section>
+
+<section id="order">
+  <div class="container">
+    <div class="order-box">
+      <span class="eyebrow" style="color:var(--gold);font-size:0.78rem;letter-spacing:4px;text-transform:uppercase;">Order Online</span>
+      <h2 style="margin-top:16px;">Get your coffee delivered</h2>
+      <p>Order beans, ready-to-drink bottles, or a full brew kit — delivered fresh to your door.</p>
+      <a href="#" class="btn btn-primary">Start an Order</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">Amber<span>.</span></div>
+        <p class="footer-desc">A small-batch coffee roastery, cupping and roasting since 2017.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="#about">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#order">Order Online</a>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <p>7 Roast Lane<br>Chennai, Tamil Nadu</p>
+        <p>Mon–Sun, 7am – 8pm</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+910000000000">+91 00000 00000</a>
+        <a href="mailto:hello@noircoffee.example">hello@noircoffee.example</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Amber Bean. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
